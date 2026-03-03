@@ -5,7 +5,7 @@
 
 int main(void) {
     DDRD |= _BV(LED_PIN); // Sätt PD1 till output
-    DDRD &= ~_BV(PB0); // Sätt PB0 (PCINT0 pinnen) till input
+    DDRB &= ~_BV(PB0); // Sätt PB0 (PCINT0 pinnen) till input
 
     // Vi ska trigga på en förändring på någon av pinnarna i PORTB, vilket betyder att vi vill sätta PCIE0 till 1
     //    i PCICR-registret (enligt sida 56).
